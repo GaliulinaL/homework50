@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HW-50-2</title>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <link rel="stylesheet" href="0.2.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="text/babel">
+      const Header = () => {
+  return <div className="header">Ритуальное агентство "Светлый Берег"</div>;
+};
+const Sidebar = () => {
+  return (
+    <div className="sidebar">
+      <div className="sidebar-top"></div>
+      <a href="#">Главная</a>
+      <a href="#">Услуги</a>
+      <a href="#">Цены</a>
+      <a href="#">Контакты</a>
+    </div>
+  );
+};
+const Content = () => {
+  return (
+    <div className="content">
+      <h2>С заботой и уважением</h2>
+      <p>Мы проведём похороны так, что они станут воплощением Вашей любви к близкому человеку.</p>
+      <p>В наше ритуальное бюро обращаются по рекомендации, доверяя достойно провести траурные мероприятия.</p>
+      <img src="https://ritual24.com.ua/wp-content/uploads/2022/06/funeral-main.webp" />
+      <h3 className="advantages-title">
+        Почему стоит выбрать именно наше ритуальное агентство
+      </h3>
+      <ul className="advantages">
+        <li>
+          Наши сотрудники максимально корректно для родственников и близких
+          покойного человека возьмут на себя все заботы по организации и
+          проведению траурного мероприятия.
+        </li>
+        <li>
+          Распорядитель центра ритуальных услуг «Светлый Берег» защитит вас
+          от любых схем обмана при взаимодействии с сотрудниками служб
+          экстренного вызова, моргов, кладбищ и колумбариев.
+        </li>
+        <li>
+          В похоронном деле не может быть задержек. У нас не бывает сбоев —
+          инфраструктура предприятия позволяет нам проводить 20 траурных
+          церемоний в день строго по графику.
+        </li>
+      </ul>
+    </div>
+  );
+};
+const Footer = () => {
+  return <div className="footer">© 2026 Ритуальное агентство "Светлый Берег"</div>;
+};
+const App = () => {
+  return (
+    <div>
+      <Header />
+      <div className="main">
+        <Sidebar />
+        <Content />
+      </div>
+      <Footer />
+    </div>
+  );
+};
+ReactDOM.createRoot(document.getElementById('app')).render(<App />);
+</script>
+  </body>
+</html>

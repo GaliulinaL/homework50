@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f0;
+  margin: 0;
+}
+
+.header {
+  background: #ebe7e2;
+  color: #2f2923;
+  padding: 30px;
+  text-align: center;
+  font-size: 50px;
+  font-weight: 600;
+  border-bottom: 2px solid #5a5248;
+}
+
+.main {
+  display: flex;
+}
+
+.sidebar {
+  width: 220px;
+  background: #d6c2a8;
+  padding: 0;
+}
+
+.sidebar-top {
+  background: #5a5248;
+  height: 40px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 15px 10px;
+  color: #4a4036;
+  text-decoration: none;
+  border-bottom: 1px solid #b8a38c;
+}
+
+.sidebar a:hover {
+  background: #c4ae93;
+  color: #2f2923;
+}
+
+.content {
+  flex: 1;
+  padding: 25px;
+  background: #ebe7e2;
+}
+
+.content h2 {
+  color: #4a4036;
+  font-size: 40px;
+}
+
+.content p {
+  color: #5a5248;
+  font-size: 16px;
+}
+
+.content img {
+  margin-top: 15px;
+  width: 100%;
+  max-width: 1300px;
+  border-radius: 10px;
+}
+
+.advantages-title {
+  margin-top: 25px;
+  color: #4a4036;
+  font-size: 40px;
+}
+
+.advantages {
+  margin-top: 10px;
+  padding-left: 20px;
+  max-width: 50%;
+}
+
+.advantages li {
+  margin-bottom: 10px;
+  line-height: 1.5;
+  color: #5a5248;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.footer {
+  background: #4a4036;
+  color: #d6c2a8;
+  text-align: center;
+  padding: 10px;
+}
