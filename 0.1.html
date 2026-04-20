@@ -1,22 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HW-50-1</title>
-  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
-
-  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
-
-  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
-  <link rel="stylesheet" href="0.1.css">
-</head>
-<body>
-  <div id="app"></div>
-
-  <script type="text/babel">
-
-    const Movie = ({title, year, image}) => {
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HW-50-1</title>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <link rel="stylesheet" href="0.1.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="text/babel">
+      const Movie = ({title, year, image}) => {
   return (
     <div className="movie-card">
       <img src={image} alt={title} />
@@ -25,35 +21,29 @@
     </div>
   );
 };
-
 const App = () => {
   return (
     <div className="container">
-
       <Movie 
         title="What Dreams May Come"
         year="1998"
         image="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRMRijHRXOoB61sH8d8Iq-y8e2ri9KlGLkFg&s"
       />
-
       <Movie 
         title="Fast Five"
         year="2011"
         image="https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8338313_p_v10_bb.jpg"
       />
-
       <Movie 
         title="Then Came You"
         year="2018"
         image="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtxtv9L3UtXu-tY79N7V589Z5MW5wbmEvCVQ&s"
       />
-
     </div>
   );
 };
-
 ReactDOM.createRoot(document.getElementById('app')).render(<App />);
-
 </script>
-</body>
+  </body>
 </html>
+<!--update-->
